@@ -1,0 +1,16 @@
+{
+  "name": "union-data-proxy",
+  "version": "1.0.0",
+  "description": "安全代理服务",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "leancloud-storage": "^4.13.2",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": "16.x"
+  }
+}
